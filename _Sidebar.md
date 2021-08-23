@@ -16,6 +16,6 @@
 <details>
     <summary>📋 Templates</summary>
     
-- [Issue](https://github.com/bbzzkk/livemd/wiki/13.-Architecture)
-- [Pull-Request](https://github.com/bbzzkk/livemd/wiki/07.-PR-Template)
+- [Issue](https://github.com/ONE-TED/init_convention/wiki/04.-Issue-Template)
+- [Pull-Request](https://github.com/ONE-TED/init_convention/wiki/05.-PR-Template)
 </details>
